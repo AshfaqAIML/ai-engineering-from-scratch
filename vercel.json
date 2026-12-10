@@ -65,6 +65,10 @@
   ],
   "rewrites": [
     {
+      "source": "/dashboard",
+      "destination": "/dashboard.html"
+    },
+    {
       "source": "/lesson",
       "destination": "/api/lesson"
     },

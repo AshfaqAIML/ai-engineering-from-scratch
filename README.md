@@ -193,7 +193,7 @@ python3 scripts/project_test.py tool-call-firewall \
 
 ### On the website
 
-Open any completed lesson on [aiengineeringfromscratch.com](https://aiengineeringfromscratch.com) or expand a phase under [Contents](#contents). No setup, no cloning.
+Open any completed lesson on [aiengineeringfromscratch.com](https://aiengineeringfromscratch.com) or expand a phase under [Contents](#contents). No setup, no cloning. You can also try the fork live demo at [ai-engineering-from-scratch-mu-dun.vercel.app](https://ai-engineering-from-scratch-mu-dun.vercel.app/) with a private reader dashboard (progress, streak, continue reading).
 
 ### With an AI tutor
 
@@ -1442,6 +1442,10 @@ MIT. Use it however you want — fork it, teach it, sell it, ship it. Attributio
 not required.
 
 Maintained by [Rohit Ghumare](https://github.com/rohitg00) and the community.
+
+**Live demo & reader dashboard:** deployed and maintained by [Ashfaq](https://github.com/AshfaqAIML) — fork at [github.com/AshfaqAIML/ai-engineering-from-scratch](https://github.com/AshfaqAIML/ai-engineering-from-scratch). The accounts, reading-progress, and streak features on this fork are original additions.
+
+Connect: [GitHub](https://github.com/AshfaqAIML) · [LinkedIn](https://www.linkedin.com/in/ishfaq-dar-aaa277240/) · [Website](https://my-website-psi-puce-82.vercel.app/) · [Email](mailto:Dar1.Ishfaq36@gmail.com)
 
 <sub>
   <a href="https://x.com/ghumare64">@ghumare64</a> &nbsp;·&nbsp;
